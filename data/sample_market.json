@@ -1,0 +1,3424 @@
+{
+  "symbol": "YUBI-SIM",
+  "snapshots": [
+    {
+      "timestamp": 1700000000.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.98,
+          "size": 25.0
+        },
+        {
+          "price": 99.97,
+          "size": 15.9
+        },
+        {
+          "price": 99.96,
+          "size": 8.4
+        }
+      ],
+      "asks": [
+        {
+          "price": 100.0,
+          "size": 30.8
+        },
+        {
+          "price": 100.01,
+          "size": 18.5
+        },
+        {
+          "price": 100.02,
+          "size": 11.3
+        }
+      ],
+      "trades": []
+    },
+    {
+      "timestamp": 1700000000.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 100.0,
+          "size": 29.0
+        },
+        {
+          "price": 99.99,
+          "size": 17.0
+        },
+        {
+          "price": 99.98,
+          "size": 11.2
+        }
+      ],
+      "asks": [
+        {
+          "price": 100.02,
+          "size": 28.7
+        },
+        {
+          "price": 100.03,
+          "size": 14.7
+        },
+        {
+          "price": 100.04,
+          "size": 9.8
+        }
+      ],
+      "trades": []
+    },
+    {
+      "timestamp": 1700000001.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.99,
+          "size": 26.2
+        },
+        {
+          "price": 99.98,
+          "size": 16.8
+        },
+        {
+          "price": 99.97,
+          "size": 10.5
+        }
+      ],
+      "asks": [
+        {
+          "price": 100.01,
+          "size": 26.8
+        },
+        {
+          "price": 100.02,
+          "size": 13.3
+        },
+        {
+          "price": 100.03,
+          "size": 10.6
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.99,
+          "size": 1.0,
+          "side": "sell",
+          "timestamp": 1700000001.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000001.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.97,
+          "size": 30.1
+        },
+        {
+          "price": 99.96,
+          "size": 18.9
+        },
+        {
+          "price": 99.95,
+          "size": 14.4
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.99,
+          "size": 25.5
+        },
+        {
+          "price": 100.0,
+          "size": 14.8
+        },
+        {
+          "price": 100.01,
+          "size": 10.9
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.99,
+          "size": 2.0,
+          "side": "buy",
+          "timestamp": 1700000001.5
+        },
+        {
+          "price": 99.97,
+          "size": 1.0,
+          "side": "sell",
+          "timestamp": 1700000001.5
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000002.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.97,
+          "size": 27.0
+        },
+        {
+          "price": 99.96,
+          "size": 13.1
+        },
+        {
+          "price": 99.95,
+          "size": 12.1
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.99,
+          "size": 30.7
+        },
+        {
+          "price": 100.0,
+          "size": 15.0
+        },
+        {
+          "price": 100.01,
+          "size": 12.8
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.97,
+          "size": 5.0,
+          "side": "sell",
+          "timestamp": 1700000002.0
+        },
+        {
+          "price": 99.97,
+          "size": 5.0,
+          "side": "sell",
+          "timestamp": 1700000002.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000002.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.96,
+          "size": 30.2
+        },
+        {
+          "price": 99.95,
+          "size": 15.5
+        },
+        {
+          "price": 99.94,
+          "size": 13.1
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.98,
+          "size": 29.6
+        },
+        {
+          "price": 99.99,
+          "size": 17.0
+        },
+        {
+          "price": 100.0,
+          "size": 13.2
+        }
+      ],
+      "trades": []
+    },
+    {
+      "timestamp": 1700000003.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.95,
+          "size": 24.8
+        },
+        {
+          "price": 99.94,
+          "size": 15.6
+        },
+        {
+          "price": 99.93,
+          "size": 9.4
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.97,
+          "size": 31.1
+        },
+        {
+          "price": 99.98,
+          "size": 17.1
+        },
+        {
+          "price": 99.99,
+          "size": 11.5
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.97,
+          "size": 3.0,
+          "side": "buy",
+          "timestamp": 1700000003.0
+        },
+        {
+          "price": 99.97,
+          "size": 5.0,
+          "side": "buy",
+          "timestamp": 1700000003.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000003.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.91,
+          "size": 28.1
+        },
+        {
+          "price": 99.9,
+          "size": 18.3
+        },
+        {
+          "price": 99.89,
+          "size": 11.2
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.93,
+          "size": 27.6
+        },
+        {
+          "price": 99.94,
+          "size": 13.5
+        },
+        {
+          "price": 99.95,
+          "size": 13.0
+        }
+      ],
+      "trades": []
+    },
+    {
+      "timestamp": 1700000004.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.92,
+          "size": 29.7
+        },
+        {
+          "price": 99.91,
+          "size": 16.6
+        },
+        {
+          "price": 99.9,
+          "size": 10.2
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.94,
+          "size": 26.2
+        },
+        {
+          "price": 99.95,
+          "size": 14.8
+        },
+        {
+          "price": 99.96,
+          "size": 11.3
+        }
+      ],
+      "trades": []
+    },
+    {
+      "timestamp": 1700000004.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.91,
+          "size": 31.8
+        },
+        {
+          "price": 99.9,
+          "size": 15.7
+        },
+        {
+          "price": 99.89,
+          "size": 10.1
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.93,
+          "size": 27.3
+        },
+        {
+          "price": 99.94,
+          "size": 13.1
+        },
+        {
+          "price": 99.95,
+          "size": 7.6
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.91,
+          "size": 3.0,
+          "side": "sell",
+          "timestamp": 1700000004.5
+        },
+        {
+          "price": 99.91,
+          "size": 2.0,
+          "side": "sell",
+          "timestamp": 1700000004.5
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000005.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.9,
+          "size": 30.8
+        },
+        {
+          "price": 99.89,
+          "size": 14.1
+        },
+        {
+          "price": 99.88,
+          "size": 9.6
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.92,
+          "size": 27.3
+        },
+        {
+          "price": 99.93,
+          "size": 14.4
+        },
+        {
+          "price": 99.94,
+          "size": 13.8
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.9,
+          "size": 5.0,
+          "side": "sell",
+          "timestamp": 1700000005.0
+        },
+        {
+          "price": 99.92,
+          "size": 1.0,
+          "side": "buy",
+          "timestamp": 1700000005.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000005.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.92,
+          "size": 32.8
+        },
+        {
+          "price": 99.91,
+          "size": 15.4
+        },
+        {
+          "price": 99.9,
+          "size": 9.8
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.94,
+          "size": 23.5
+        },
+        {
+          "price": 99.95,
+          "size": 14.4
+        },
+        {
+          "price": 99.96,
+          "size": 11.8
+        }
+      ],
+      "trades": []
+    },
+    {
+      "timestamp": 1700000006.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.94,
+          "size": 26.7
+        },
+        {
+          "price": 99.93,
+          "size": 12.4
+        },
+        {
+          "price": 99.92,
+          "size": 11.2
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.96,
+          "size": 32.9
+        },
+        {
+          "price": 99.97,
+          "size": 16.8
+        },
+        {
+          "price": 99.98,
+          "size": 14.9
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.94,
+          "size": 2.0,
+          "side": "sell",
+          "timestamp": 1700000006.0
+        },
+        {
+          "price": 99.94,
+          "size": 4.0,
+          "side": "sell",
+          "timestamp": 1700000006.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000006.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.97,
+          "size": 27.7
+        },
+        {
+          "price": 99.96,
+          "size": 13.7
+        },
+        {
+          "price": 99.95,
+          "size": 11.7
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.99,
+          "size": 26.1
+        },
+        {
+          "price": 100.0,
+          "size": 14.7
+        },
+        {
+          "price": 100.01,
+          "size": 9.8
+        }
+      ],
+      "trades": []
+    },
+    {
+      "timestamp": 1700000007.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 100.0,
+          "size": 22.8
+        },
+        {
+          "price": 99.99,
+          "size": 13.2
+        },
+        {
+          "price": 99.98,
+          "size": 9.1
+        }
+      ],
+      "asks": [
+        {
+          "price": 100.02,
+          "size": 27.8
+        },
+        {
+          "price": 100.03,
+          "size": 16.9
+        },
+        {
+          "price": 100.04,
+          "size": 12.1
+        }
+      ],
+      "trades": [
+        {
+          "price": 100.02,
+          "size": 5.0,
+          "side": "buy",
+          "timestamp": 1700000007.0
+        },
+        {
+          "price": 100.0,
+          "size": 2.0,
+          "side": "sell",
+          "timestamp": 1700000007.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000007.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.98,
+          "size": 23.7
+        },
+        {
+          "price": 99.97,
+          "size": 14.1
+        },
+        {
+          "price": 99.96,
+          "size": 12.1
+        }
+      ],
+      "asks": [
+        {
+          "price": 100.0,
+          "size": 29.4
+        },
+        {
+          "price": 100.01,
+          "size": 16.2
+        },
+        {
+          "price": 100.02,
+          "size": 13.0
+        }
+      ],
+      "trades": [
+        {
+          "price": 100.0,
+          "size": 4.0,
+          "side": "buy",
+          "timestamp": 1700000007.5
+        },
+        {
+          "price": 99.98,
+          "size": 1.0,
+          "side": "sell",
+          "timestamp": 1700000007.5
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000008.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.99,
+          "size": 27.2
+        },
+        {
+          "price": 99.98,
+          "size": 13.8
+        },
+        {
+          "price": 99.97,
+          "size": 10.9
+        }
+      ],
+      "asks": [
+        {
+          "price": 100.01,
+          "size": 27.0
+        },
+        {
+          "price": 100.02,
+          "size": 18.2
+        },
+        {
+          "price": 100.03,
+          "size": 13.6
+        }
+      ],
+      "trades": [
+        {
+          "price": 100.01,
+          "size": 5.0,
+          "side": "buy",
+          "timestamp": 1700000008.0
+        },
+        {
+          "price": 99.99,
+          "size": 1.0,
+          "side": "sell",
+          "timestamp": 1700000008.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000008.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 100.01,
+          "size": 25.9
+        },
+        {
+          "price": 100.0,
+          "size": 13.9
+        },
+        {
+          "price": 99.99,
+          "size": 9.9
+        }
+      ],
+      "asks": [
+        {
+          "price": 100.03,
+          "size": 28.3
+        },
+        {
+          "price": 100.04,
+          "size": 13.9
+        },
+        {
+          "price": 100.05,
+          "size": 14.9
+        }
+      ],
+      "trades": [
+        {
+          "price": 100.01,
+          "size": 4.0,
+          "side": "sell",
+          "timestamp": 1700000008.5
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000009.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 100.03,
+          "size": 31.1
+        },
+        {
+          "price": 100.02,
+          "size": 16.1
+        },
+        {
+          "price": 100.01,
+          "size": 10.1
+        }
+      ],
+      "asks": [
+        {
+          "price": 100.05,
+          "size": 27.6
+        },
+        {
+          "price": 100.06,
+          "size": 12.9
+        },
+        {
+          "price": 100.07,
+          "size": 8.2
+        }
+      ],
+      "trades": [
+        {
+          "price": 100.03,
+          "size": 3.0,
+          "side": "sell",
+          "timestamp": 1700000009.0
+        },
+        {
+          "price": 100.05,
+          "size": 5.0,
+          "side": "buy",
+          "timestamp": 1700000009.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000009.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.99,
+          "size": 25.5
+        },
+        {
+          "price": 99.98,
+          "size": 17.7
+        },
+        {
+          "price": 99.97,
+          "size": 8.8
+        }
+      ],
+      "asks": [
+        {
+          "price": 100.01,
+          "size": 27.9
+        },
+        {
+          "price": 100.02,
+          "size": 12.8
+        },
+        {
+          "price": 100.03,
+          "size": 13.4
+        }
+      ],
+      "trades": [
+        {
+          "price": 100.01,
+          "size": 5.0,
+          "side": "buy",
+          "timestamp": 1700000009.5
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000010.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 100.01,
+          "size": 28.2
+        },
+        {
+          "price": 100.0,
+          "size": 16.0
+        },
+        {
+          "price": 99.99,
+          "size": 9.8
+        }
+      ],
+      "asks": [
+        {
+          "price": 100.03,
+          "size": 27.8
+        },
+        {
+          "price": 100.04,
+          "size": 17.8
+        },
+        {
+          "price": 100.05,
+          "size": 12.4
+        }
+      ],
+      "trades": []
+    },
+    {
+      "timestamp": 1700000010.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 100.02,
+          "size": 28.6
+        },
+        {
+          "price": 100.01,
+          "size": 18.6
+        },
+        {
+          "price": 100.0,
+          "size": 12.4
+        }
+      ],
+      "asks": [
+        {
+          "price": 100.04,
+          "size": 29.7
+        },
+        {
+          "price": 100.05,
+          "size": 12.1
+        },
+        {
+          "price": 100.06,
+          "size": 11.4
+        }
+      ],
+      "trades": []
+    },
+    {
+      "timestamp": 1700000011.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 100.04,
+          "size": 29.2
+        },
+        {
+          "price": 100.03,
+          "size": 17.1
+        },
+        {
+          "price": 100.02,
+          "size": 8.8
+        }
+      ],
+      "asks": [
+        {
+          "price": 100.06,
+          "size": 31.7
+        },
+        {
+          "price": 100.07,
+          "size": 15.4
+        },
+        {
+          "price": 100.08,
+          "size": 13.8
+        }
+      ],
+      "trades": [
+        {
+          "price": 100.06,
+          "size": 5.0,
+          "side": "buy",
+          "timestamp": 1700000011.0
+        },
+        {
+          "price": 100.06,
+          "size": 5.0,
+          "side": "buy",
+          "timestamp": 1700000011.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000011.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 100.05,
+          "size": 28.4
+        },
+        {
+          "price": 100.04,
+          "size": 14.5
+        },
+        {
+          "price": 100.03,
+          "size": 10.8
+        }
+      ],
+      "asks": [
+        {
+          "price": 100.07,
+          "size": 23.1
+        },
+        {
+          "price": 100.08,
+          "size": 14.5
+        },
+        {
+          "price": 100.09,
+          "size": 11.1
+        }
+      ],
+      "trades": [
+        {
+          "price": 100.07,
+          "size": 3.0,
+          "side": "buy",
+          "timestamp": 1700000011.5
+        },
+        {
+          "price": 100.05,
+          "size": 3.0,
+          "side": "sell",
+          "timestamp": 1700000011.5
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000012.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 100.07,
+          "size": 25.1
+        },
+        {
+          "price": 100.06,
+          "size": 11.3
+        },
+        {
+          "price": 100.05,
+          "size": 11.3
+        }
+      ],
+      "asks": [
+        {
+          "price": 100.09,
+          "size": 29.1
+        },
+        {
+          "price": 100.1,
+          "size": 18.3
+        },
+        {
+          "price": 100.11,
+          "size": 10.7
+        }
+      ],
+      "trades": [
+        {
+          "price": 100.09,
+          "size": 4.0,
+          "side": "buy",
+          "timestamp": 1700000012.0
+        },
+        {
+          "price": 100.07,
+          "size": 1.0,
+          "side": "sell",
+          "timestamp": 1700000012.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000012.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 100.12,
+          "size": 30.7
+        },
+        {
+          "price": 100.11,
+          "size": 17.2
+        },
+        {
+          "price": 100.1,
+          "size": 9.9
+        }
+      ],
+      "asks": [
+        {
+          "price": 100.14,
+          "size": 27.6
+        },
+        {
+          "price": 100.15,
+          "size": 12.2
+        },
+        {
+          "price": 100.16,
+          "size": 9.4
+        }
+      ],
+      "trades": []
+    },
+    {
+      "timestamp": 1700000013.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 100.12,
+          "size": 24.1
+        },
+        {
+          "price": 100.11,
+          "size": 17.1
+        },
+        {
+          "price": 100.1,
+          "size": 11.6
+        }
+      ],
+      "asks": [
+        {
+          "price": 100.14,
+          "size": 31.2
+        },
+        {
+          "price": 100.15,
+          "size": 15.7
+        },
+        {
+          "price": 100.16,
+          "size": 9.8
+        }
+      ],
+      "trades": []
+    },
+    {
+      "timestamp": 1700000013.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 100.13,
+          "size": 32.2
+        },
+        {
+          "price": 100.12,
+          "size": 17.9
+        },
+        {
+          "price": 100.11,
+          "size": 14.5
+        }
+      ],
+      "asks": [
+        {
+          "price": 100.15,
+          "size": 23.3
+        },
+        {
+          "price": 100.16,
+          "size": 13.6
+        },
+        {
+          "price": 100.17,
+          "size": 12.5
+        }
+      ],
+      "trades": [
+        {
+          "price": 100.13,
+          "size": 3.0,
+          "side": "sell",
+          "timestamp": 1700000013.5
+        },
+        {
+          "price": 100.15,
+          "size": 1.0,
+          "side": "buy",
+          "timestamp": 1700000013.5
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000014.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 100.13,
+          "size": 26.0
+        },
+        {
+          "price": 100.12,
+          "size": 14.5
+        },
+        {
+          "price": 100.11,
+          "size": 13.5
+        }
+      ],
+      "asks": [
+        {
+          "price": 100.15,
+          "size": 30.7
+        },
+        {
+          "price": 100.16,
+          "size": 17.5
+        },
+        {
+          "price": 100.17,
+          "size": 9.7
+        }
+      ],
+      "trades": [
+        {
+          "price": 100.15,
+          "size": 3.0,
+          "side": "buy",
+          "timestamp": 1700000014.0
+        },
+        {
+          "price": 100.15,
+          "size": 1.0,
+          "side": "buy",
+          "timestamp": 1700000014.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000014.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 100.14,
+          "size": 28.2
+        },
+        {
+          "price": 100.13,
+          "size": 16.1
+        },
+        {
+          "price": 100.12,
+          "size": 9.3
+        }
+      ],
+      "asks": [
+        {
+          "price": 100.16,
+          "size": 30.0
+        },
+        {
+          "price": 100.17,
+          "size": 17.7
+        },
+        {
+          "price": 100.18,
+          "size": 13.9
+        }
+      ],
+      "trades": []
+    },
+    {
+      "timestamp": 1700000015.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 100.02,
+          "size": 15.5
+        },
+        {
+          "price": 100.01,
+          "size": 9.7
+        },
+        {
+          "price": 100.0,
+          "size": 7.7
+        }
+      ],
+      "asks": [
+        {
+          "price": 100.08,
+          "size": 38.3
+        },
+        {
+          "price": 100.09,
+          "size": 22.1
+        },
+        {
+          "price": 100.1,
+          "size": 17.5
+        }
+      ],
+      "trades": [
+        {
+          "price": 100.02,
+          "size": 5.0,
+          "side": "sell",
+          "timestamp": 1700000015.0
+        },
+        {
+          "price": 100.02,
+          "size": 1.0,
+          "side": "sell",
+          "timestamp": 1700000015.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000015.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.94,
+          "size": 19.5
+        },
+        {
+          "price": 99.93,
+          "size": 13.2
+        },
+        {
+          "price": 99.92,
+          "size": 9.4
+        }
+      ],
+      "asks": [
+        {
+          "price": 100.0,
+          "size": 34.8
+        },
+        {
+          "price": 100.01,
+          "size": 20.6
+        },
+        {
+          "price": 100.02,
+          "size": 16.0
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.94,
+          "size": 3.0,
+          "side": "sell",
+          "timestamp": 1700000015.5
+        },
+        {
+          "price": 99.94,
+          "size": 3.0,
+          "side": "sell",
+          "timestamp": 1700000015.5
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000016.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.86,
+          "size": 16.0
+        },
+        {
+          "price": 99.85,
+          "size": 10.7
+        },
+        {
+          "price": 99.84,
+          "size": 7.0
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.92,
+          "size": 40.2
+        },
+        {
+          "price": 99.93,
+          "size": 21.4
+        },
+        {
+          "price": 99.94,
+          "size": 15.8
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.86,
+          "size": 2.0,
+          "side": "sell",
+          "timestamp": 1700000016.0
+        },
+        {
+          "price": 99.86,
+          "size": 4.0,
+          "side": "sell",
+          "timestamp": 1700000016.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000016.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.78,
+          "size": 19.3
+        },
+        {
+          "price": 99.77,
+          "size": 11.3
+        },
+        {
+          "price": 99.76,
+          "size": 8.4
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.84,
+          "size": 40.2
+        },
+        {
+          "price": 99.85,
+          "size": 19.2
+        },
+        {
+          "price": 99.86,
+          "size": 11.6
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.78,
+          "size": 4.0,
+          "side": "sell",
+          "timestamp": 1700000016.5
+        },
+        {
+          "price": 99.78,
+          "size": 5.0,
+          "side": "sell",
+          "timestamp": 1700000016.5
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000017.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.71,
+          "size": 17.9
+        },
+        {
+          "price": 99.7,
+          "size": 10.5
+        },
+        {
+          "price": 99.69,
+          "size": 9.9
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.77,
+          "size": 36.0
+        },
+        {
+          "price": 99.78,
+          "size": 22.8
+        },
+        {
+          "price": 99.79,
+          "size": 12.6
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.71,
+          "size": 5.0,
+          "side": "sell",
+          "timestamp": 1700000017.0
+        },
+        {
+          "price": 99.71,
+          "size": 5.0,
+          "side": "sell",
+          "timestamp": 1700000017.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000017.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.64,
+          "size": 17.3
+        },
+        {
+          "price": 99.63,
+          "size": 12.1
+        },
+        {
+          "price": 99.62,
+          "size": 6.4
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.7,
+          "size": 39.7
+        },
+        {
+          "price": 99.71,
+          "size": 21.4
+        },
+        {
+          "price": 99.72,
+          "size": 12.8
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.64,
+          "size": 2.0,
+          "side": "sell",
+          "timestamp": 1700000017.5
+        },
+        {
+          "price": 99.7,
+          "size": 5.0,
+          "side": "buy",
+          "timestamp": 1700000017.5
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000018.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.58,
+          "size": 17.7
+        },
+        {
+          "price": 99.57,
+          "size": 8.8
+        },
+        {
+          "price": 99.56,
+          "size": 8.0
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.64,
+          "size": 38.5
+        },
+        {
+          "price": 99.65,
+          "size": 21.6
+        },
+        {
+          "price": 99.66,
+          "size": 13.0
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.58,
+          "size": 1.0,
+          "side": "sell",
+          "timestamp": 1700000018.0
+        },
+        {
+          "price": 99.64,
+          "size": 1.0,
+          "side": "buy",
+          "timestamp": 1700000018.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000018.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.52,
+          "size": 19.9
+        },
+        {
+          "price": 99.51,
+          "size": 12.4
+        },
+        {
+          "price": 99.5,
+          "size": 7.9
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.58,
+          "size": 36.1
+        },
+        {
+          "price": 99.59,
+          "size": 21.6
+        },
+        {
+          "price": 99.6,
+          "size": 14.9
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.58,
+          "size": 1.0,
+          "side": "buy",
+          "timestamp": 1700000018.5
+        },
+        {
+          "price": 99.52,
+          "size": 4.0,
+          "side": "sell",
+          "timestamp": 1700000018.5
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000019.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.44,
+          "size": 18.8
+        },
+        {
+          "price": 99.43,
+          "size": 13.0
+        },
+        {
+          "price": 99.42,
+          "size": 9.4
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.5,
+          "size": 40.5
+        },
+        {
+          "price": 99.51,
+          "size": 21.1
+        },
+        {
+          "price": 99.52,
+          "size": 14.6
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.44,
+          "size": 5.0,
+          "side": "sell",
+          "timestamp": 1700000019.0
+        },
+        {
+          "price": 99.44,
+          "size": 2.0,
+          "side": "sell",
+          "timestamp": 1700000019.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000019.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.34,
+          "size": 19.7
+        },
+        {
+          "price": 99.33,
+          "size": 9.2
+        },
+        {
+          "price": 99.32,
+          "size": 8.9
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.4,
+          "size": 37.6
+        },
+        {
+          "price": 99.41,
+          "size": 18.9
+        },
+        {
+          "price": 99.42,
+          "size": 16.2
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.34,
+          "size": 2.0,
+          "side": "sell",
+          "timestamp": 1700000019.5
+        },
+        {
+          "price": 99.34,
+          "size": 1.0,
+          "side": "sell",
+          "timestamp": 1700000019.5
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000020.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.28,
+          "size": 17.3
+        },
+        {
+          "price": 99.27,
+          "size": 8.1
+        },
+        {
+          "price": 99.26,
+          "size": 7.4
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.34,
+          "size": 40.1
+        },
+        {
+          "price": 99.35,
+          "size": 18.3
+        },
+        {
+          "price": 99.36,
+          "size": 12.5
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.28,
+          "size": 4.0,
+          "side": "sell",
+          "timestamp": 1700000020.0
+        },
+        {
+          "price": 99.28,
+          "size": 5.0,
+          "side": "sell",
+          "timestamp": 1700000020.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000020.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.21,
+          "size": 18.0
+        },
+        {
+          "price": 99.2,
+          "size": 12.6
+        },
+        {
+          "price": 99.19,
+          "size": 9.7
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.27,
+          "size": 35.1
+        },
+        {
+          "price": 99.28,
+          "size": 19.7
+        },
+        {
+          "price": 99.29,
+          "size": 17.3
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.21,
+          "size": 5.0,
+          "side": "sell",
+          "timestamp": 1700000020.5
+        },
+        {
+          "price": 99.21,
+          "size": 1.0,
+          "side": "sell",
+          "timestamp": 1700000020.5
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000021.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.16,
+          "size": 17.6
+        },
+        {
+          "price": 99.15,
+          "size": 12.6
+        },
+        {
+          "price": 99.14,
+          "size": 9.5
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.22,
+          "size": 40.1
+        },
+        {
+          "price": 99.23,
+          "size": 20.6
+        },
+        {
+          "price": 99.24,
+          "size": 16.4
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.22,
+          "size": 4.0,
+          "side": "buy",
+          "timestamp": 1700000021.0
+        },
+        {
+          "price": 99.16,
+          "size": 4.0,
+          "side": "sell",
+          "timestamp": 1700000021.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000021.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.1,
+          "size": 18.2
+        },
+        {
+          "price": 99.09,
+          "size": 11.6
+        },
+        {
+          "price": 99.08,
+          "size": 9.4
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.16,
+          "size": 37.1
+        },
+        {
+          "price": 99.17,
+          "size": 22.2
+        },
+        {
+          "price": 99.18,
+          "size": 16.6
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.16,
+          "size": 5.0,
+          "side": "buy",
+          "timestamp": 1700000021.5
+        },
+        {
+          "price": 99.1,
+          "size": 4.0,
+          "side": "sell",
+          "timestamp": 1700000021.5
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000022.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.02,
+          "size": 15.8
+        },
+        {
+          "price": 99.01,
+          "size": 12.8
+        },
+        {
+          "price": 99.0,
+          "size": 6.6
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.08,
+          "size": 37.3
+        },
+        {
+          "price": 99.09,
+          "size": 18.5
+        },
+        {
+          "price": 99.1,
+          "size": 13.5
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.02,
+          "size": 3.0,
+          "side": "sell",
+          "timestamp": 1700000022.0
+        },
+        {
+          "price": 99.02,
+          "size": 4.0,
+          "side": "sell",
+          "timestamp": 1700000022.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000022.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.05,
+          "size": 31.9
+        },
+        {
+          "price": 99.04,
+          "size": 17.7
+        },
+        {
+          "price": 99.03,
+          "size": 12.9
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.09,
+          "size": 25.5
+        },
+        {
+          "price": 99.1,
+          "size": 14.9
+        },
+        {
+          "price": 99.11,
+          "size": 11.1
+        }
+      ],
+      "trades": []
+    },
+    {
+      "timestamp": 1700000023.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.09,
+          "size": 34.2
+        },
+        {
+          "price": 99.08,
+          "size": 19.0
+        },
+        {
+          "price": 99.07,
+          "size": 15.8
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.13,
+          "size": 24.4
+        },
+        {
+          "price": 99.14,
+          "size": 14.4
+        },
+        {
+          "price": 99.15,
+          "size": 7.8
+        }
+      ],
+      "trades": []
+    },
+    {
+      "timestamp": 1700000023.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.12,
+          "size": 34.0
+        },
+        {
+          "price": 99.11,
+          "size": 18.0
+        },
+        {
+          "price": 99.1,
+          "size": 15.8
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.16,
+          "size": 21.2
+        },
+        {
+          "price": 99.17,
+          "size": 10.6
+        },
+        {
+          "price": 99.18,
+          "size": 9.4
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.12,
+          "size": 2.0,
+          "side": "sell",
+          "timestamp": 1700000023.5
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000024.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.12,
+          "size": 34.6
+        },
+        {
+          "price": 99.11,
+          "size": 16.1
+        },
+        {
+          "price": 99.1,
+          "size": 13.6
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.16,
+          "size": 24.4
+        },
+        {
+          "price": 99.17,
+          "size": 11.7
+        },
+        {
+          "price": 99.18,
+          "size": 12.2
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.16,
+          "size": 4.0,
+          "side": "buy",
+          "timestamp": 1700000024.0
+        },
+        {
+          "price": 99.16,
+          "size": 2.0,
+          "side": "buy",
+          "timestamp": 1700000024.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000024.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.13,
+          "size": 30.7
+        },
+        {
+          "price": 99.12,
+          "size": 18.9
+        },
+        {
+          "price": 99.11,
+          "size": 14.7
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.17,
+          "size": 23.9
+        },
+        {
+          "price": 99.18,
+          "size": 10.5
+        },
+        {
+          "price": 99.19,
+          "size": 11.7
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.13,
+          "size": 5.0,
+          "side": "sell",
+          "timestamp": 1700000024.5
+        },
+        {
+          "price": 99.13,
+          "size": 3.0,
+          "side": "sell",
+          "timestamp": 1700000024.5
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000025.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.14,
+          "size": 30.7
+        },
+        {
+          "price": 99.13,
+          "size": 15.2
+        },
+        {
+          "price": 99.12,
+          "size": 13.0
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.18,
+          "size": 23.6
+        },
+        {
+          "price": 99.19,
+          "size": 12.4
+        },
+        {
+          "price": 99.2,
+          "size": 9.2
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.18,
+          "size": 4.0,
+          "side": "buy",
+          "timestamp": 1700000025.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000025.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.17,
+          "size": 34.5
+        },
+        {
+          "price": 99.16,
+          "size": 19.5
+        },
+        {
+          "price": 99.15,
+          "size": 11.7
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.21,
+          "size": 22.4
+        },
+        {
+          "price": 99.22,
+          "size": 15.7
+        },
+        {
+          "price": 99.23,
+          "size": 11.4
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.17,
+          "size": 4.0,
+          "side": "sell",
+          "timestamp": 1700000025.5
+        },
+        {
+          "price": 99.21,
+          "size": 5.0,
+          "side": "buy",
+          "timestamp": 1700000025.5
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000026.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.2,
+          "size": 35.2
+        },
+        {
+          "price": 99.19,
+          "size": 20.4
+        },
+        {
+          "price": 99.18,
+          "size": 12.9
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.24,
+          "size": 20.3
+        },
+        {
+          "price": 99.25,
+          "size": 11.3
+        },
+        {
+          "price": 99.26,
+          "size": 10.2
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.24,
+          "size": 4.0,
+          "side": "buy",
+          "timestamp": 1700000026.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000026.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.26,
+          "size": 35.4
+        },
+        {
+          "price": 99.25,
+          "size": 16.4
+        },
+        {
+          "price": 99.24,
+          "size": 12.1
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.3,
+          "size": 20.8
+        },
+        {
+          "price": 99.31,
+          "size": 14.7
+        },
+        {
+          "price": 99.32,
+          "size": 11.9
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.26,
+          "size": 5.0,
+          "side": "sell",
+          "timestamp": 1700000026.5
+        },
+        {
+          "price": 99.3,
+          "size": 2.0,
+          "side": "buy",
+          "timestamp": 1700000026.5
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000027.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.31,
+          "size": 33.2
+        },
+        {
+          "price": 99.3,
+          "size": 19.3
+        },
+        {
+          "price": 99.29,
+          "size": 13.0
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.35,
+          "size": 24.3
+        },
+        {
+          "price": 99.36,
+          "size": 13.8
+        },
+        {
+          "price": 99.37,
+          "size": 11.3
+        }
+      ],
+      "trades": []
+    },
+    {
+      "timestamp": 1700000027.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.33,
+          "size": 27.7
+        },
+        {
+          "price": 99.32,
+          "size": 15.2
+        },
+        {
+          "price": 99.31,
+          "size": 13.9
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.35,
+          "size": 28.4
+        },
+        {
+          "price": 99.36,
+          "size": 15.2
+        },
+        {
+          "price": 99.37,
+          "size": 12.0
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.33,
+          "size": 3.0,
+          "side": "sell",
+          "timestamp": 1700000027.5
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000028.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.34,
+          "size": 25.7
+        },
+        {
+          "price": 99.33,
+          "size": 17.6
+        },
+        {
+          "price": 99.32,
+          "size": 9.1
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.36,
+          "size": 30.6
+        },
+        {
+          "price": 99.37,
+          "size": 17.2
+        },
+        {
+          "price": 99.38,
+          "size": 13.2
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.34,
+          "size": 5.0,
+          "side": "sell",
+          "timestamp": 1700000028.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000028.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.4,
+          "size": 27.4
+        },
+        {
+          "price": 99.39,
+          "size": 14.6
+        },
+        {
+          "price": 99.38,
+          "size": 9.3
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.42,
+          "size": 26.6
+        },
+        {
+          "price": 99.43,
+          "size": 16.5
+        },
+        {
+          "price": 99.44,
+          "size": 8.4
+        }
+      ],
+      "trades": []
+    },
+    {
+      "timestamp": 1700000029.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.39,
+          "size": 30.5
+        },
+        {
+          "price": 99.38,
+          "size": 17.9
+        },
+        {
+          "price": 99.37,
+          "size": 11.3
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.41,
+          "size": 27.6
+        },
+        {
+          "price": 99.42,
+          "size": 15.8
+        },
+        {
+          "price": 99.43,
+          "size": 10.9
+        }
+      ],
+      "trades": []
+    },
+    {
+      "timestamp": 1700000029.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.38,
+          "size": 28.5
+        },
+        {
+          "price": 99.37,
+          "size": 16.8
+        },
+        {
+          "price": 99.36,
+          "size": 13.4
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.4,
+          "size": 22.6
+        },
+        {
+          "price": 99.41,
+          "size": 14.6
+        },
+        {
+          "price": 99.42,
+          "size": 8.3
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.38,
+          "size": 1.0,
+          "side": "sell",
+          "timestamp": 1700000029.5
+        },
+        {
+          "price": 99.38,
+          "size": 1.0,
+          "side": "sell",
+          "timestamp": 1700000029.5
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000030.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.4,
+          "size": 29.1
+        },
+        {
+          "price": 99.39,
+          "size": 15.0
+        },
+        {
+          "price": 99.38,
+          "size": 10.2
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.42,
+          "size": 29.3
+        },
+        {
+          "price": 99.43,
+          "size": 17.8
+        },
+        {
+          "price": 99.44,
+          "size": 11.7
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.42,
+          "size": 5.0,
+          "side": "buy",
+          "timestamp": 1700000030.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000030.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.42,
+          "size": 26.9
+        },
+        {
+          "price": 99.41,
+          "size": 12.8
+        },
+        {
+          "price": 99.4,
+          "size": 8.9
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.44,
+          "size": 31.4
+        },
+        {
+          "price": 99.45,
+          "size": 14.3
+        },
+        {
+          "price": 99.46,
+          "size": 12.5
+        }
+      ],
+      "trades": []
+    },
+    {
+      "timestamp": 1700000031.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.4,
+          "size": 23.8
+        },
+        {
+          "price": 99.39,
+          "size": 15.2
+        },
+        {
+          "price": 99.38,
+          "size": 10.1
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.42,
+          "size": 29.4
+        },
+        {
+          "price": 99.43,
+          "size": 18.2
+        },
+        {
+          "price": 99.44,
+          "size": 13.5
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.4,
+          "size": 5.0,
+          "side": "sell",
+          "timestamp": 1700000031.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000031.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.42,
+          "size": 29.2
+        },
+        {
+          "price": 99.41,
+          "size": 18.4
+        },
+        {
+          "price": 99.4,
+          "size": 9.1
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.44,
+          "size": 27.9
+        },
+        {
+          "price": 99.45,
+          "size": 17.0
+        },
+        {
+          "price": 99.46,
+          "size": 9.0
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.42,
+          "size": 5.0,
+          "side": "sell",
+          "timestamp": 1700000031.5
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000032.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.4,
+          "size": 29.4
+        },
+        {
+          "price": 99.39,
+          "size": 15.4
+        },
+        {
+          "price": 99.38,
+          "size": 11.8
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.42,
+          "size": 24.9
+        },
+        {
+          "price": 99.43,
+          "size": 14.5
+        },
+        {
+          "price": 99.44,
+          "size": 11.1
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.4,
+          "size": 5.0,
+          "side": "sell",
+          "timestamp": 1700000032.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000032.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.44,
+          "size": 28.5
+        },
+        {
+          "price": 99.43,
+          "size": 17.5
+        },
+        {
+          "price": 99.42,
+          "size": 11.9
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.46,
+          "size": 29.9
+        },
+        {
+          "price": 99.47,
+          "size": 19.2
+        },
+        {
+          "price": 99.48,
+          "size": 10.4
+        }
+      ],
+      "trades": []
+    },
+    {
+      "timestamp": 1700000033.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.48,
+          "size": 29.2
+        },
+        {
+          "price": 99.47,
+          "size": 19.3
+        },
+        {
+          "price": 99.46,
+          "size": 13.7
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.5,
+          "size": 25.1
+        },
+        {
+          "price": 99.51,
+          "size": 14.3
+        },
+        {
+          "price": 99.52,
+          "size": 13.6
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.5,
+          "size": 3.0,
+          "side": "buy",
+          "timestamp": 1700000033.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000033.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.51,
+          "size": 26.4
+        },
+        {
+          "price": 99.5,
+          "size": 15.9
+        },
+        {
+          "price": 99.49,
+          "size": 12.5
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.53,
+          "size": 29.0
+        },
+        {
+          "price": 99.54,
+          "size": 15.4
+        },
+        {
+          "price": 99.55,
+          "size": 8.9
+        }
+      ],
+      "trades": []
+    },
+    {
+      "timestamp": 1700000034.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.5,
+          "size": 26.3
+        },
+        {
+          "price": 99.49,
+          "size": 17.9
+        },
+        {
+          "price": 99.48,
+          "size": 11.2
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.52,
+          "size": 29.2
+        },
+        {
+          "price": 99.53,
+          "size": 17.0
+        },
+        {
+          "price": 99.54,
+          "size": 11.2
+        }
+      ],
+      "trades": []
+    },
+    {
+      "timestamp": 1700000034.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.53,
+          "size": 27.8
+        },
+        {
+          "price": 99.52,
+          "size": 14.2
+        },
+        {
+          "price": 99.51,
+          "size": 10.1
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.55,
+          "size": 25.2
+        },
+        {
+          "price": 99.56,
+          "size": 13.2
+        },
+        {
+          "price": 99.57,
+          "size": 13.6
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.55,
+          "size": 5.0,
+          "side": "buy",
+          "timestamp": 1700000034.5
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000035.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.51,
+          "size": 26.9
+        },
+        {
+          "price": 99.5,
+          "size": 14.7
+        },
+        {
+          "price": 99.49,
+          "size": 9.6
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.53,
+          "size": 25.7
+        },
+        {
+          "price": 99.54,
+          "size": 16.7
+        },
+        {
+          "price": 99.55,
+          "size": 13.4
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.51,
+          "size": 4.0,
+          "side": "sell",
+          "timestamp": 1700000035.0
+        },
+        {
+          "price": 99.51,
+          "size": 3.0,
+          "side": "sell",
+          "timestamp": 1700000035.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000035.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.49,
+          "size": 30.9
+        },
+        {
+          "price": 99.48,
+          "size": 15.8
+        },
+        {
+          "price": 99.47,
+          "size": 13.9
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.51,
+          "size": 26.4
+        },
+        {
+          "price": 99.52,
+          "size": 14.8
+        },
+        {
+          "price": 99.53,
+          "size": 11.4
+        }
+      ],
+      "trades": []
+    },
+    {
+      "timestamp": 1700000036.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.52,
+          "size": 29.7
+        },
+        {
+          "price": 99.51,
+          "size": 16.6
+        },
+        {
+          "price": 99.5,
+          "size": 10.8
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.54,
+          "size": 28.4
+        },
+        {
+          "price": 99.55,
+          "size": 16.3
+        },
+        {
+          "price": 99.56,
+          "size": 9.4
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.52,
+          "size": 4.0,
+          "side": "sell",
+          "timestamp": 1700000036.0
+        },
+        {
+          "price": 99.52,
+          "size": 4.0,
+          "side": "sell",
+          "timestamp": 1700000036.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000036.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.54,
+          "size": 28.5
+        },
+        {
+          "price": 99.53,
+          "size": 14.5
+        },
+        {
+          "price": 99.52,
+          "size": 12.6
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.56,
+          "size": 27.5
+        },
+        {
+          "price": 99.57,
+          "size": 13.5
+        },
+        {
+          "price": 99.58,
+          "size": 11.7
+        }
+      ],
+      "trades": []
+    },
+    {
+      "timestamp": 1700000037.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.55,
+          "size": 30.0
+        },
+        {
+          "price": 99.54,
+          "size": 15.9
+        },
+        {
+          "price": 99.53,
+          "size": 13.8
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.57,
+          "size": 28.3
+        },
+        {
+          "price": 99.58,
+          "size": 17.4
+        },
+        {
+          "price": 99.59,
+          "size": 11.5
+        }
+      ],
+      "trades": []
+    },
+    {
+      "timestamp": 1700000037.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.58,
+          "size": 28.5
+        },
+        {
+          "price": 99.57,
+          "size": 17.7
+        },
+        {
+          "price": 99.56,
+          "size": 11.5
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.6,
+          "size": 30.2
+        },
+        {
+          "price": 99.61,
+          "size": 15.2
+        },
+        {
+          "price": 99.62,
+          "size": 11.1
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.6,
+          "size": 2.0,
+          "side": "buy",
+          "timestamp": 1700000037.5
+        },
+        {
+          "price": 99.6,
+          "size": 3.0,
+          "side": "buy",
+          "timestamp": 1700000037.5
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000038.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.58,
+          "size": 29.1
+        },
+        {
+          "price": 99.57,
+          "size": 17.2
+        },
+        {
+          "price": 99.56,
+          "size": 9.9
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.6,
+          "size": 31.1
+        },
+        {
+          "price": 99.61,
+          "size": 15.3
+        },
+        {
+          "price": 99.62,
+          "size": 13.0
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.58,
+          "size": 1.0,
+          "side": "sell",
+          "timestamp": 1700000038.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000038.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.56,
+          "size": 27.4
+        },
+        {
+          "price": 99.55,
+          "size": 13.4
+        },
+        {
+          "price": 99.54,
+          "size": 13.1
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.58,
+          "size": 25.7
+        },
+        {
+          "price": 99.59,
+          "size": 18.0
+        },
+        {
+          "price": 99.6,
+          "size": 12.3
+        }
+      ],
+      "trades": []
+    },
+    {
+      "timestamp": 1700000039.0,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.58,
+          "size": 24.9
+        },
+        {
+          "price": 99.57,
+          "size": 14.1
+        },
+        {
+          "price": 99.56,
+          "size": 9.1
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.6,
+          "size": 30.1
+        },
+        {
+          "price": 99.61,
+          "size": 14.9
+        },
+        {
+          "price": 99.62,
+          "size": 11.6
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.58,
+          "size": 2.0,
+          "side": "sell",
+          "timestamp": 1700000039.0
+        },
+        {
+          "price": 99.6,
+          "size": 1.0,
+          "side": "buy",
+          "timestamp": 1700000039.0
+        }
+      ]
+    },
+    {
+      "timestamp": 1700000039.5,
+      "symbol": "YUBI-SIM",
+      "tick_size": 0.01,
+      "lot_size": 1.0,
+      "bids": [
+        {
+          "price": 99.52,
+          "size": 28.6
+        },
+        {
+          "price": 99.51,
+          "size": 14.2
+        },
+        {
+          "price": 99.5,
+          "size": 11.3
+        }
+      ],
+      "asks": [
+        {
+          "price": 99.54,
+          "size": 27.8
+        },
+        {
+          "price": 99.55,
+          "size": 16.0
+        },
+        {
+          "price": 99.56,
+          "size": 12.1
+        }
+      ],
+      "trades": [
+        {
+          "price": 99.52,
+          "size": 5.0,
+          "side": "sell",
+          "timestamp": 1700000039.5
+        }
+      ]
+    }
+  ]
+}

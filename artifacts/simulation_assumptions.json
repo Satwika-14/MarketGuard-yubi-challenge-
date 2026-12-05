@@ -1,0 +1,7 @@
+{
+  "matching_model": "Discrete-tick matching against opposing market trades and top-of-book crosses capped by available liquidity.",
+  "queue_priority": "FIFO queue position inside resting price levels is abstracted; touches at or beyond resting price fill up to opposing trade/depth liquidity.",
+  "latency": "Deterministic single-tick decision-to-execution alignment without stochastic network jitter.",
+  "market_impact": "Agent orders do not permanently alter exogenous scenario mid-price trajectories except in competing-MM spread dynamics.",
+  "disclaimer": "Simulated performance reflects synthetic/replayed microstructure assumptions and should not be equated with live production exchange returns."
+}
