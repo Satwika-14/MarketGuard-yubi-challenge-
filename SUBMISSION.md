@@ -6,8 +6,7 @@
 
 **GitHub Repository Link:** https://github.com/Satwika-14/MarketGuard-yubi-challenge-
 
-**Target Commit Hash:** c51da8ab9159bfcf636e526aef7cdd6affd16743
-
+**Target Commit Hash:** c07e07322645a51d756e107efd514d0ba9e7cfcd      
 ## 1. Problem Definition
 
 The objective is to build an automated market-making agent that continuously generates buy and sell quotes while seeking spread capture and controlling inventory exposure. The system must reduce vulnerability to adverse selection and toxic order flow under changing and adversarial market conditions.
