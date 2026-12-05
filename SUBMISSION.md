@@ -4,9 +4,8 @@
 
 **Institution & Roll Identifier:** VIT-AP University | 23BCE8911
 
-**GitHub Repository Link:** [Insert your GitHub repository URL]
-
-**Target Commit Hash:** [Insert your final commit SHA]
+**GitHub Repository Link:** https://github.com/Satwika-14/MarketGuard-yubi-challenge-
+**Target Commit Hash:** c51da8ab9159bfcf636e526aef7cdd6affd16743
 
 ## 1. Problem Definition
 
